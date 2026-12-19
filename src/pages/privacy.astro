@@ -23,61 +23,75 @@ const updated = '[To confirm: date we publish this]';
         <li>We never ask for your passwords or bank details.</li>
         <li>We never sell your details or give them away for advertising.</li>
         <li>You can ask to see, change or delete your details at any time.</li>
+        <li>Questions? Email us at <span class="todo">{contactEmail}</span>.</li>
       </ul>
 
-      <h2>Who we are</h2>
-      <p>{brand} runs small, live online classes in AI and online safety for beginners. Our founders are Johann and Roan. In this policy, "we" and "us" means {brand}.</p>
-      <p class="todo">[To confirm: our business or legal name, and ABN if we have one]</p>
-
-      <h2>What we collect</h2>
-      <p>When you book a free class, we ask for:</p>
-      <ul>
-        <li>your first name and email address</li>
-        <li>the device you will join on, and how comfortable you feel with technology, so we can pitch the class at the right level</li>
-      </ul>
-      <p>If you join a course, we may also have:</p>
-      <ul>
-        <li>anything you choose to tell us in emails, calls or classes</li>
-        <li>your face, voice and name as they appear in class recordings (you can keep your camera off if you prefer)</li>
-      </ul>
-      <p>We never ask for passwords, bank details or card numbers. In class, you practise on safe dummy accounts, never your real ones.</p>
-
-      <h2>Why we use it</h2>
-      <ul>
-        <li>To arrange your free class and set-up call, and send you the joining link</li>
-        <li>To send you class reminders, recordings and handouts</li>
-        <li>To answer your questions</li>
-        <li>To send you news about new classes, but only if you have said yes. Every email has an unsubscribe link.</li>
-      </ul>
-
-      <h2>Booking for someone else</h2>
-      <p>Many people book a class for a parent or friend. If you do, please check they are happy for you to give us their name and email address.</p>
-
-      <h2>Who else sees it</h2>
-      <p>We use a few trusted services to run the website and classes. They only get what they need to do their job:</p>
-      <ul>
-        <li><b>MailerLite</b> keeps our email list and sends our emails.</li>
-        <li><b>Zoom</b> runs the live classes and recordings.</li>
-        <li><b>Netlify</b> hosts this website.</li>
-        <li><b>Google Fonts</b> provides the lettering on this website, so Google sees your device's internet address when a page loads.</li>
-      </ul>
-      <p>Some of these services store information outside Australia. <span class="todo">[To confirm: the countries, from each service's own privacy policy]</span></p>
-      <p>We only share your details with anyone else if the law requires it.</p>
-
-      <h2>Class recordings</h2>
-      <p>We record classes so you can watch them again. <span class="todo">[To confirm: who can watch them, where we keep them, and how long before we delete them]</span></p>
-
-      <h2>Cookies and tracking</h2>
-      <p>This website does not use cookies, advertising trackers or visitor analytics. If that ever changes, we will update this page first.</p>
-
-      <h2>Keeping it safe</h2>
-      <p>We use strong passwords and two-step login on every account that holds your details, and only the two founders can see them. We delete details we no longer need. <span class="todo">[To confirm: this is true for all our accounts]</span></p>
-
-      <h2>Seeing, changing or deleting your details</h2>
-      <p>Email us at <span class="todo">{contactEmail}</span> and we will reply within 30 days. To stop our emails, click "unsubscribe" at the bottom of any email.</p>
-
-      <h2>Worried about how we have handled your details?</h2>
-      <p>Please tell us first at <span class="todo">{contactEmail}</span>, and we will do our best to put it right. If you are still not happy, you can contact the <a href="https://www.oaic.gov.au/privacy/privacy-complaints">Office of the Australian Information Commissioner</a>.</p>
+      <h2 class="more">The details</h2>
+      <p>Tap any heading to read more.</p>
+      <details>
+        <summary>Who we are</summary>
+        <p>{brand} runs small, live online classes in AI and online safety for beginners. Our founders are Johann and Roan. In this policy, "we" and "us" means {brand}.</p>
+        <p class="todo">[To confirm: our business or legal name, and ABN if we have one]</p>
+      </details>
+      <details>
+        <summary>What we collect</summary>
+        <p>When you book a free class, we ask for:</p>
+        <ul>
+          <li>your first name and email address</li>
+          <li>the device you will join on, and how comfortable you feel with technology, so we can pitch the class at the right level</li>
+        </ul>
+        <p>If you join a course, we may also have:</p>
+        <ul>
+          <li>anything you choose to tell us in emails, calls or classes</li>
+          <li>your face, voice and name as they appear in class recordings (you can keep your camera off if you prefer)</li>
+        </ul>
+        <p>We never ask for passwords, bank details or card numbers. In class, you practise on safe dummy accounts, never your real ones.</p>
+      </details>
+      <details>
+        <summary>Why we use it</summary>
+        <ul>
+          <li>To arrange your free class and set-up call, and send you the joining link</li>
+          <li>To send you class reminders, recordings and handouts</li>
+          <li>To answer your questions</li>
+          <li>To send you news about new classes, but only if you have said yes. Every email has an unsubscribe link.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Booking for someone else</summary>
+        <p>Many people book a class for a parent or friend. If you do, please check they are happy for you to give us their name and email address.</p>
+      </details>
+      <details>
+        <summary>Who else sees it</summary>
+        <p>We use a few trusted services to run the website and classes. They only get what they need to do their job:</p>
+        <ul>
+          <li><b>MailerLite</b> keeps our email list and sends our emails.</li>
+          <li><b>Zoom</b> runs the live classes and recordings.</li>
+          <li><b>Netlify</b> hosts this website.</li>
+          <li><b>Google Fonts</b> provides the lettering on this website, so Google sees your device's internet address when a page loads.</li>
+        </ul>
+        <p>Some of these services store information outside Australia. <span class="todo">[To confirm: the countries, from each service's own privacy policy]</span></p>
+        <p>We only share your details with anyone else if the law requires it.</p>
+      </details>
+      <details>
+        <summary>Class recordings</summary>
+        <p>We record classes so you can watch them again. <span class="todo">[To confirm: who can watch them, where we keep them, and how long before we delete them]</span></p>
+      </details>
+      <details>
+        <summary>Cookies and tracking</summary>
+        <p>This website does not use cookies, advertising trackers or visitor analytics. If that ever changes, we will update this page first.</p>
+      </details>
+      <details>
+        <summary>Keeping it safe</summary>
+        <p>We use strong passwords and two-step login on every account that holds your details, and only the two founders can see them. We delete details we no longer need. <span class="todo">[To confirm: this is true for all our accounts]</span></p>
+      </details>
+      <details>
+        <summary>Seeing, changing or deleting your details</summary>
+        <p>Email us at <span class="todo">{contactEmail}</span> and we will reply within 30 days. To stop our emails, click "unsubscribe" at the bottom of any email.</p>
+      </details>
+      <details>
+        <summary>Worried about how we have handled your details?</summary>
+        <p>Please tell us first at <span class="todo">{contactEmail}</span>, and we will do our best to put it right. If you are still not happy, you can contact the <a href="https://www.oaic.gov.au/privacy/privacy-complaints">Office of the Australian Information Commissioner</a>, the government office that looks after privacy. <span class="todo">[To confirm: keep this only once we have opted in to the Privacy Act]</span></p>
+      </details>
 
       <p class="small">Last updated: <span class="todo">{updated}</span></p>
     </div>
@@ -88,6 +102,11 @@ const updated = '[To confirm: date we publish this]';
   .lead { font-size: 21px; }
   .text { max-width: 72ch; }
   .text h2 { margin-top: 36px; font-size: 28px; }
+  .text .more { margin-top: 48px; }
+  details { border-top: 1px solid var(--line); padding: 6px 0; }
+  details:last-of-type { border-bottom: 1px solid var(--line); }
+  summary { font-weight: 800; font-size: 20px; cursor: pointer; padding: 12px 0; min-height: 44px; }
+  details[open] { padding-bottom: 16px; }
   .text li { margin-bottom: 8px; }
   .small { font-size: 17px; color: var(--soft); margin-top: 40px; }
   .todo { background: var(--sun); padding: 2px 6px; border-radius: 6px; font-weight: 700; }
