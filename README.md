@@ -48,7 +48,7 @@ Then open http://localhost:4321 in your browser.
 The site is hosted on [Netlify](https://www.netlify.com). The build settings are in `netlify.toml`, so Netlify needs no extra setup.
 
 1. Sign up at netlify.com with GitHub.
-2. Choose **Add new project → Import an existing project → GitHub**, and pick `website`. If the organisation isn't listed, click **Configure the Netlify app on GitHub** and give it access to Back-to-School-TEMP-NAME.
+2. Choose **Add new project → Import an existing project → GitHub**, and pick `Live-Website-Public`. If the organisation isn't listed, click **Configure the Netlify app on GitHub** and give it access to Back-to-School-TEMP-NAME.
 3. Netlify reads `netlify.toml` and fills in the build settings. Click **Deploy**.
 4. Every pull request then gets its own preview link, so the other founder can see the change before merging. Merging to `main` updates the live site.
 5. Once the brand name and domain are decided, add the domain under **Domain management**.
