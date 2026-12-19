@@ -1,0 +1,66 @@
+/* Shared look for every page. Colours are defined once here as variables.
+   Look: friendly pencil-yellow colours, with clean, easy-to-read type and real photos. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --ink: #1d2433;
+  --soft: #4a5263;   /* secondary text */
+  --sun: #ffcf3f;    /* main brand colour: pencil yellow */
+  --sun-deep: #f1bd22; /* photo placeholders on yellow */
+  --pale: #fff2c2;   /* icon circles, photo placeholders on white */
+  --panel: #fff7dc;  /* light yellow section background */
+  --red: #d93a3f;    /* accent: main buttons */
+  --red-text: #b8262b; /* red used for text on white (passes contrast) */
+  --line: #ece6d4;
+
+  --font-head: Lexend, system-ui, sans-serif;
+  /* Atkinson Hyperlegible was designed to be easy to read for people with low vision. */
+  --font-body: 'Atkinson Hyperlegible', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  /* Big, readable text for our 50-60 audience: keep body at 19px or more. */
+  font: 19px/1.6 var(--font-body);
+  overflow-x: clip;
+}
+h1, h2, h3 { font-family: var(--font-head); font-weight: 700; line-height: 1.08; margin: 0 0 0.4em; }
+h1 { font-size: clamp(38px, 5.4vw, 56px); }
+h2 { font-size: clamp(30px, 3.8vw, 40px); }
+h3 { font-size: 24px; }
+p { margin: 0 0 1em; max-width: 62ch; }
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+
+.band { padding-block: clamp(36px, 5vw, 72px); padding-inline: max(5vw, 16px); }
+.wrap { max-width: 1180px; margin: 0 auto; }
+.yellow { background: var(--sun); color: var(--ink); }
+.panel { background: var(--panel); }
+.lead { font-size: 21px; }
+.muted { color: var(--soft); }
+
+.btn {
+  display: inline-block;
+  background: var(--red);
+  color: #fff;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  padding: 16px 28px;
+  border-radius: 12px;
+  border: 0;
+  cursor: pointer;
+  min-height: 56px;
+}
+.btn:hover { filter: brightness(1.08); }
+
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

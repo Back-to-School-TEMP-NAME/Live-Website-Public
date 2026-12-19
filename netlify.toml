@@ -1,0 +1,19 @@
+# Settings Netlify reads when it builds and publishes the site.
+# https://docs.astro.build/en/guides/deploy/netlify/
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Basic safety headers for every page. We teach online safety, so our own
+# site should follow good practice too.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"

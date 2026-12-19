@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import { faqs, disclaimer } from '../data/site.js';
+---
+<Base title="FAQ" description="Answers to common questions about our classes, safety, refunds and certificates.">
+  <section class="band yellow">
+    <div class="wrap">
+      <h1>Questions people ask</h1>
+      <p class="lead">Can't find your question? Ask us in the free class, there are no silly questions.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      {faqs.map((f) => (
+        <details>
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+      <!-- TODO: add the privacy policy and the final refund policy before the first paid class. -->
+      <h2 class="disc">Disclaimer</h2>
+      <p>{disclaimer}</p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .lead { font-size: 21px; }
+  details { border-top: 1px solid var(--line); padding: 6px 0; }
+  summary { font-weight: 800; font-size: 20px; cursor: pointer; padding: 12px 0; min-height: 44px; }
+  details p { color: var(--soft); }
+  .disc { margin-top: 40px; font-size: 28px; }
+</style>

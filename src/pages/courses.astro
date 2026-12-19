@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import CourseCard from '../components/CourseCard.astro';
+import { courses } from '../data/site.js';
+---
+<Base title="Courses" description="Two five-week live online courses for beginners: AI for everyday life, and staying safe online.">
+  <section class="band yellow">
+    <div class="wrap">
+      <h1>Two courses, one goal: confidence</h1>
+      <p class="lead">Both are for complete beginners. If you can use a smartphone, video calls and email, you're ready. Each course has five weekly live classes of 60 to 90 minutes.</p>
+    </div>
+  </section>
+
+  <section class="band panel">
+    <div class="wrap">
+      <div class="cards">
+        {courses.map((c) => <CourseCard {...c} />)}
+      </div>
+      <p class="link">The courses link up: AI week 4 leads into scam safety, and security week 5 covers scams made with AI. Our pilot starts with the AI course.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap two">
+      <div>
+        <h2>Made for beginners</h2>
+        <ul>
+          <li>Slides with large text and one idea at a time</li>
+          <li>Captions in every class, and a phone dial-in for weak internet</li>
+          <li>A printable handout with screenshots before each class</li>
+          <li>We show each step, you do it, then we check together</li>
+          <li>A plain-English glossary, so no word stays unexplained</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Safe practice</h2>
+        <p>You practise on free AI assistants without personal details, on made-up scam emails and texts, and with a phishing quiz. Never on your real email or bank accounts.</p>
+        <a class="btn" href="/free-class">Book a free class</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .lead { font-size: 21px; }
+  .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .link { margin-top: 18px; font-size: 17px; color: var(--soft); }
+  .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); }
+  ul { padding-left: 1.1em; margin: 0; }
+  li { margin-bottom: 8px; }
+  @media (max-width: 820px) { .cards, .two { grid-template-columns: minmax(0, 1fr); } }
+</style>

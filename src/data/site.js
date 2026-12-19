@@ -1,0 +1,91 @@
+// All the website's text that appears in more than one place, or in lists,
+// lives here. Change it here and every page updates.
+
+// Working name only: change it here once the brand name is decided.
+export const brand = 'Back to Class';
+
+export const nav = [
+  { href: '/courses', label: 'Courses' },
+  { href: '/about', label: 'About & values' },
+  { href: '/faq', label: 'FAQ' },
+  { href: '/free-class', label: 'Free class' }, // shown as a button, keep it last
+];
+
+export const pilot = 'Free pilot classes start February 2027 · 8 to 10 people per class · in English';
+
+export const steps = [
+  { title: 'A free setup call', text: '15 minutes before week 1. We help you get into Zoom on your own device, step by step.' },
+  { title: 'Five live classes', text: 'One a week, 60 to 90 minutes, with 8 to 10 people. We show each step, you do it, we check together.' },
+  { title: 'Recording and handout', text: 'Every class is recorded, and you get a printable sheet with screenshots. Homework is optional.' },
+  { title: 'Help afterwards', text: 'Refresher emails and quick warnings about new scams, so you stay up to date.' },
+];
+
+export const courses = [
+  {
+    tag: 'Pilot first',
+    title: 'AI for everyday life',
+    intro: 'Use AI with confidence at home and at work, and know where its limits are.',
+    weeks: [
+      "What AI is and isn't: myths versus headlines, and your first chat with an AI assistant",
+      'Everyday helpers: writing emails, explaining letters, recipes, trip planning',
+      'Fun with photos, voice and video: make a funny video to send the family',
+      'Using AI safely: what never to share, spotting fakes and AI scams',
+      'AI at work and your future: job worries, real uses, your personal next steps',
+    ],
+  },
+  {
+    tag: 'Coming next',
+    title: 'Stay safe online',
+    intro: 'Spot scams before they reach you, and know what to do if something goes wrong.',
+    weeks: [
+      'How scammers think: phishing, phone, romance, investment and "it\'s your bank" scams',
+      'Passwords made easy: passphrases, password managers, two-step login',
+      'Safe devices: updates, Wi-Fi, backups, app permissions',
+      'Money safety: online banking, shopping, what to do in the first hour after a scam',
+      'AI-powered scams: voice clones, deepfakes, a family safe word, your safety plan',
+    ],
+  },
+];
+
+export const trust = [
+  { icon: 'people', title: 'Small live classes', text: '8 to 10 people, so every question gets answered.' },
+  { icon: 'lock', title: 'We never ask for passwords', text: 'You practise on safe dummy accounts only.' },
+  { icon: 'video', title: 'Every class recorded', text: 'Missed one? Watch it again, with a printed handout.' },
+];
+
+// Photos: put the image file in public/images/ and write its path here,
+// e.g. '/images/hero-class.jpg'. Leave it empty ('') to show a placeholder.
+export const photos = {
+  hero: '', // one of you teaching a live class, landscape (4:3), at least 1200px wide
+  heroAlt: 'One of our founders teaching a live online class',
+};
+
+// The two founders. TODO: add a square photo each (at least 600x600px)
+// and change the one-line intro to your own words.
+export const founders = [
+  { name: 'Johann', bio: 'Teaches the Stay safe online course', photo: '' },
+  { name: 'Roan', bio: 'Teaches the AI for everyday life course', photo: '' },
+];
+
+export const values = [
+  { title: 'Fun and laughter', text: 'Games, group challenges and a few laughs in every class.' },
+  { title: 'No fear', text: 'Mistakes are part of learning. Nobody looks stupid here.' },
+  { title: 'Safety first', text: 'Practice on dummy accounts, never on your real ones.' },
+  { title: 'Honest and open', text: 'We tell you the risks and the benefits, plainly.' },
+  { title: 'Faith in people', text: 'Everyone can learn this, at their own pace.' },
+  { title: 'A community', text: 'Small classes where you get to know each other.' },
+];
+
+export const faqs = [
+  { q: 'Do I need to know anything about computers?', a: "No. If you can use a smartphone, make a video call and send an email, you're ready. We ask about your level before the first class and set you up in a free 15-minute call." },
+  { q: 'Will you ever ask for my passwords or bank details?', a: "Never. We'll never ask you to share your inbox or banking on screen either. All practice happens on safe dummy accounts and made-up scam messages." },
+  { q: 'What if I miss a class?', a: 'Every class is recorded, and you get a printable handout with the steps and screenshots.' },
+  { q: 'Can my son or daughter help me get started?', a: 'Yes. A family member is welcome to sit in on your first class, and many places are booked by adult children for their parents.' },
+  { q: 'What does it cost, and can I get a refund?', a: 'The February pilot is free. Prices and the full refund policy will be published before the first paid class in March 2027, and they will always respect your rights under Australian consumer law.' },
+  { q: 'Do I get a certificate?', a: 'Yes, our own certificate of completion. It shows you finished the course; it is not an accredited qualification.' },
+  { q: 'Will this make me 100% safe from scams?', a: "No course can promise that, and we won't pretend otherwise. You'll learn the habits that stop most scams, and exactly what to do if something goes wrong." },
+];
+
+// Must appear on the website, booking form and first slide (see CLAUDE.md).
+export const disclaimer =
+  'This course teaches general awareness and good habits. It cannot guarantee you will never be scammed or hacked, and it is not financial, legal or technical support for your own accounts. If you think you have been scammed, contact your bank and the police straight away.';

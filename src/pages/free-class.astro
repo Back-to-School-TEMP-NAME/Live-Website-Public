@@ -1,0 +1,80 @@
+---
+import Base from '../layouts/Base.astro';
+import { disclaimer } from '../data/site.js';
+const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
+---
+<Base title="Free class" description="Join a free five-week pilot class in February 2027.">
+  <section class="band yellow">
+    <div class="wrap free">
+      <div>
+        <h1>Join a free pilot class</h1>
+        <p class="lead">In February 2027 we're running our first course for free with a small group. In return, we ask for your honest feedback.</p>
+        <ul>
+          <li>Free, live, 5 weeks, 8 to 10 people</li>
+          <li>A family member may sit in on your first class</li>
+          <li>Captions in every class, and a phone dial-in if your internet is weak</li>
+          <li>We'll send you a setup sheet for your own device</li>
+        </ul>
+      </div>
+
+      <!-- TODO: connect this form to MailerLite (or another email tool) so sign-ups reach us. -->
+      <form id="signup" novalidate>
+        <label for="name">Your first name<input id="name" name="name" autocomplete="given-name" required /></label>
+        <label for="email">Email address<input id="email" name="email" type="email" autocomplete="email" required /></label>
+        <label for="device">What will you join on?
+          <select id="device" name="device">
+            <option>Computer or laptop</option>
+            <option>Tablet / iPad</option>
+            <option>Smartphone</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+        <fieldset>
+          <legend>How comfortable are you with technology today?</legend>
+          <div class="scale">
+            {levels.map((l, i) => (
+              <label><input type="radio" name="level" value={i + 1} checked={i === 1} />{l}</label>
+            ))}
+          </div>
+        </fieldset>
+        <p class="small">{disclaimer}</p>
+        <button class="btn" type="submit">Book my free class</button>
+        <div id="msg" role="status"></div>
+      </form>
+    </div>
+  </section>
+</Base>
+
+<script>
+  const form = document.getElementById('signup') as HTMLFormElement;
+  const msg = document.getElementById('msg') as HTMLDivElement;
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = (form.elements.namedItem('name') as HTMLInputElement).value.trim();
+    const email = (form.elements.namedItem('email') as HTMLInputElement).value.trim();
+    msg.style.display = 'block';
+    if (!name || !/.+@.+\..+/.test(email)) {
+      msg.textContent = 'Please add your first name and a valid email address.';
+      return;
+    }
+    msg.textContent = 'Thank you! This form is not connected yet, so nothing was sent.';
+  });
+</script>
+
+<style>
+  .lead { font-size: 21px; }
+  .free { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+  ul { padding-left: 1.1em; margin: 0; }
+  li { margin-bottom: 8px; }
+  form { background: #fff; border-radius: 20px; padding: clamp(20px, 3vw, 32px); display: grid; gap: 16px; }
+  label, legend { font-weight: 800; display: grid; gap: 6px; font-size: 18px; }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  legend { margin-bottom: 6px; }
+  input, select { font: inherit; font-size: 18px; padding: 12px 14px; border: 2px solid #c9c2ad; border-radius: 12px; background: #fff; color: var(--ink); min-height: 52px; width: 100%; }
+  .scale { display: flex; gap: 8px; flex-wrap: wrap; }
+  .scale label { font-weight: 600; display: flex; align-items: center; gap: 6px; border: 2px solid #c9c2ad; border-radius: 12px; padding: 8px 14px; min-height: 48px; cursor: pointer; }
+  .scale input { width: auto; min-height: 0; }
+  .small { font-size: 14px; color: var(--soft); margin: 0; }
+  #msg { display: none; background: var(--panel); border-radius: 12px; padding: 14px; font-weight: 600; }
+  @media (max-width: 820px) { .free { grid-template-columns: minmax(0, 1fr); } }
+</style>

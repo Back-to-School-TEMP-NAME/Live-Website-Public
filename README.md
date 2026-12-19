@@ -1,0 +1,62 @@
+# Course website
+
+Website for our live online courses in AI and scam safety for beginners. Built with [Astro](https://astro.build).
+
+"Back to Class" is a working name. Change it in `src/data/site.js` once the brand name is decided.
+
+## Pages
+
+| Page | File |
+| --- | --- |
+| Home | `src/pages/index.astro` |
+| Courses | `src/pages/courses.astro` |
+| About & values | `src/pages/about.astro` |
+| Free class sign-up | `src/pages/free-class.astro` |
+| FAQ | `src/pages/faq.astro` |
+
+Most text (courses, values, FAQ, disclaimer) lives in `src/data/site.js`.
+
+## Adding photos
+
+1. Put the photo in `public/images/`, e.g. `public/images/johann.jpg` (JPG, at least 600×600 px for founders, 1200 px wide for the big homepage photo).
+2. Open `src/data/site.js` and write the path, e.g. `photo: '/images/johann.jpg'`, plus the name and one line about the person.
+3. Until a photo is set, the site shows a dashed placeholder box.
+
+Use real photos of us and our classes only, no stock photos of strangers.
+
+## How to make a change
+
+1. Start from the latest `main`.
+2. Make a new branch, e.g. `johann/home-page-photos`.
+3. Make your changes. With Claude Code, just describe what you want; it follows `CLAUDE.md`.
+4. Check the site still builds: `npm run build`.
+5. Open a pull request on GitHub. Another founder reviews it and clicks **Merge**.
+
+## Run it on your own computer (optional)
+
+You need [Node.js](https://nodejs.org) 20 or newer.
+
+```sh
+npm install
+npm run dev
+```
+
+Then open http://localhost:4321 in your browser.
+
+## Putting the site online (Netlify)
+
+The site is hosted on [Netlify](https://www.netlify.com). The build settings are in `netlify.toml`, so Netlify needs no extra setup.
+
+1. Sign up at netlify.com with GitHub.
+2. Choose **Add new project → Import an existing project → GitHub**, and pick `website`. If the organisation isn't listed, click **Configure the Netlify app on GitHub** and give it access to Back-to-School-TEMP-NAME.
+3. Netlify reads `netlify.toml` and fills in the build settings. Click **Deploy**.
+4. Every pull request then gets its own preview link, so the other founder can see the change before merging. Merging to `main` updates the live site.
+5. Once the brand name and domain are decided, add the domain under **Domain management**.
+
+## Still to do
+
+- [ ] Pick the brand name and update `src/data/site.js`
+- [ ] Add real founder photos and intros, and the big homepage photo (see "Adding photos")
+- [ ] Connect the sign-up form to MailerLite
+- [ ] Add a privacy policy and the final refund policy
+- [ ] Connect Netlify (see "Putting the site online") and add our own domain

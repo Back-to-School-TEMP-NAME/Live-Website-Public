@@ -1,0 +1,26 @@
+---
+interface Props {
+  tag: string;
+  title: string;
+  intro: string;
+  weeks: string[];
+}
+const { tag, title, intro, weeks } = Astro.props;
+---
+<article class="card">
+  <span class="tag">{tag}</span>
+  <h3>{title}</h3>
+  <p>{intro}</p>
+  <ol>
+    {weeks.map((w, i) => <li><b>Week {i + 1}</b><span>{w}</span></li>)}
+  </ol>
+</article>
+
+<style>
+  .card { background: var(--bg); border-radius: 20px; padding: clamp(20px, 3vw, 32px); }
+  .tag { display: inline-block; background: var(--sun); font-weight: 800; font-size: 15px; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px; }
+  ol { list-style: none; padding: 0; margin: 14px 0 0; }
+  li { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+  li b { color: var(--red-text); }
+  @media (max-width: 420px) { li { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
+</style>
