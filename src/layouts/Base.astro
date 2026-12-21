@@ -6,9 +6,8 @@ import { brand, nav, disclaimer } from '../data/site.js';
 interface Props {
   title?: string;
   description?: string;
-  noindex?: boolean; // true keeps a page out of search engines
 }
-const { title, description = 'Small, live online classes in AI and scam safety for beginners.', noindex = false } = Astro.props;
+const { title, description = 'Small, live online classes in AI and scam safety for beginners.' } = Astro.props;
 // Show "Brave" in red in the logo wordmark.
 const [before, after] = brand.includes('Brave') ? brand.split('Brave') : [brand, null];
 const pageTitle = title ? `${title} · ${brand}` : brand;
@@ -25,7 +24,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {noindex && <meta name="robots" content="noindex" />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

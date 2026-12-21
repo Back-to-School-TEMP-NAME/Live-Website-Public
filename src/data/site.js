@@ -69,11 +69,41 @@ export const photos = {
   heroAlt: 'One of our founders teaching a live online class',
 };
 
-// The two founders. TODO: add a square photo each (at least 600x600px)
-// and change the one-line intro to your own words.
+// The two founders. TODO (Johann and Roan): add a square headshot each
+// (at least 600x600px) and fill in bio and funFact in your own words.
+// Empty text shows a placeholder on the About page.
 export const founders = [
-  { name: 'Johann', bio: 'Teaches the Stay safe online course', photo: '' },
-  { name: 'Roan', bio: 'Teaches the AI for everyday life course', photo: '' },
+  {
+    name: 'Johann',
+    role: 'Teaches the Stay safe online course',
+    bio: '', // 2 to 3 sentences: who you are, why you teach this
+    funFact: '', // one fun fact about you
+    photo: '',
+  },
+  {
+    name: 'Roan',
+    role: 'Teaches the AI for everyday life course',
+    bio: '',
+    funFact: '',
+    photo: '',
+  },
+];
+
+// "How we met" on the About page. TODO (Johann and Roan): write the story
+// in your own words, 1 to 3 short paragraphs. Empty shows a placeholder.
+export const howWeMet = {
+  title: 'How we met',
+  lead: 'We met while each of us was solo travelling around Australia.',
+  paragraphs: [],
+};
+
+// Casual photos of the two of you together, shown under "How we met".
+// Put each file in public/images/ and write its path in src, e.g. '/images/together-1.jpg'.
+// Describe what's in each photo in alt, for people who can't see it.
+export const togetherPhotos = [
+  { src: '', alt: '', label: 'Photo of you two together (travelling in Australia?)' },
+  { src: '', alt: '', label: 'Photo of you two together (just being yourselves)' },
+  { src: '', alt: '', label: 'Photo of you two together (planning or teaching)' },
 ];
 
 export const values = [
