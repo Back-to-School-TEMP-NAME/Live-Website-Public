@@ -2,7 +2,7 @@
 
 Website for our live online courses in AI and scam safety for beginners. Built with [Astro](https://astro.build).
 
-"Back to Class" is a working name. Change it in `src/data/site.js` once the brand name is decided.
+Our brand name is **The Brave Class**, at [thebraveclass.com](https://thebraveclass.com). The name is set once in `src/data/site.js`, and the address in `astro.config.mjs`.
 
 ## Pages
 
@@ -51,11 +51,10 @@ The site is hosted on [Netlify](https://www.netlify.com). The build settings are
 2. Choose **Add new project → Import an existing project → GitHub**, and pick `website`. If the organisation isn't listed, click **Configure the Netlify app on GitHub** and give it access to Back-to-School-TEMP-NAME.
 3. Netlify reads `netlify.toml` and fills in the build settings. Click **Deploy**.
 4. Every pull request then gets its own preview link, so the other founder can see the change before merging. Merging to `main` updates the live site.
-5. Once the brand name and domain are decided, add the domain under **Domain management**.
+5. Our domain, thebraveclass.com, is added in Netlify under **Domain management**.
 
 ## Still to do
 
-- [ ] Pick the brand name and update `src/data/site.js`
 - [ ] Add real founder photos and intros, and the big homepage photo (see "Adding photos")
 - [ ] Connect the sign-up form to MailerLite
 - [ ] Add a privacy policy and the final refund policy
