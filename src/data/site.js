@@ -1,8 +1,8 @@
 // All the website's text that appears in more than one place, or in lists,
 // lives here. Change it here and every page updates.
 
-// Working name only: change it here once the brand name is decided.
-export const brand = 'Back to Class';
+// Our brand name. Change it here and every page updates.
+export const brand = 'The Brave Class';
 
 export const nav = [
   { href: '/courses', label: 'Courses' },
