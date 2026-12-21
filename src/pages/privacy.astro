@@ -2,10 +2,8 @@
 import Base from '../layouts/Base.astro';
 import { brand } from '../data/site.js';
 
-// TODO (founders): fill in every part marked "To confirm" before this page goes live,
-// then remove its yellow highlight (the class="todo" around it).
 const contactEmail = 'hello@thebraveclass.com';
-const updated = '[To confirm: date we publish this]';
+const updated = '23 December 2026';
 ---
 <Base title="Privacy policy" description="What personal information we collect, why, and how we look after it.">
   <section class="band yellow">
@@ -64,7 +62,7 @@ const updated = '[To confirm: date we publish this]';
         <p>We use a few trusted services to run the website and classes. They only get what they need to do their job. Most of them keep information outside Australia, so here is where each one keeps it:</p>
         <ul>
           <li><b>MailerLite</b> keeps our email list, runs the booking form and sends our emails. It keeps your name and email address in Europe (in the Netherlands or Germany).</li>
-          <li><b>Zoho Mail</b> holds our business email inbox, so it keeps any emails you send us. Zoho has data centres in several countries, including Australia, the United States, Europe and India, and picks one when an account is set up. Ours is still being set up, and we will name the country here once it is ready.</li>
+          <li><b>Zoho Mail</b> holds our business email inbox, so it keeps any emails you send us. It keeps them in the United States.</li>
           <li><b>Zoom</b> runs the live classes and recordings. Zoom is an American company and usually keeps recordings in the United States.</li>
           <li><b>Netlify</b> hosts this website. It is an American company and may keep simple visit records, such as your device's internet address, in the United States and other countries.</li>
           <li><b>Google Fonts</b> provides the lettering on this website, so Google sees your device's internet address when a page loads. Google may handle this in the United States and other countries.</li>
@@ -73,7 +71,11 @@ const updated = '[To confirm: date we publish this]';
       </details>
       <details>
         <summary>Class recordings</summary>
-        <p>We record classes so you can watch them again. <span class="todo">[To confirm: who can watch them, where we keep them, and how long before we delete them]</span></p>
+        <p>We record classes so you can watch them again. The recordings are kept with Zoom.</p>
+        <ul>
+          <li><b>Who can watch them:</b> you and your classmates, and us, your teachers. We watch them to prepare for the next class and to keep getting better at teaching.</li>
+          <li><b>How long we keep them:</b> for the length of your course, which is 5 weeks. Then we delete them.</li>
+        </ul>
       </details>
       <details>
         <summary>Cookies and tracking</summary>
@@ -81,7 +83,13 @@ const updated = '[To confirm: date we publish this]';
       </details>
       <details>
         <summary>Keeping it safe</summary>
-        <p>We use strong passwords and two-step login on every account that holds your details, and only the two founders can see them. We delete details we no longer need. <span class="todo">[To confirm: this is true for all our accounts]</span></p>
+        <ul>
+          <li>Every account that holds your details has a strong password and two-step login. That means signing in needs a code from our phone as well as the password.</li>
+          <li>Only the two founders can get into those accounts.</li>
+          <li>We share each class recording only with the people in that class.</li>
+          <li>We delete details when we no longer need them, and recordings once your course ends.</li>
+          <li>No system is perfectly safe. If something ever goes wrong with your details, we will tell you as soon as we can and explain what we are doing about it.</li>
+        </ul>
       </details>
       <details>
         <summary>Seeing, changing or deleting your details</summary>
@@ -92,7 +100,7 @@ const updated = '[To confirm: date we publish this]';
         <p>Please tell us at <a href={`mailto:${contactEmail}`}>{contactEmail}</a>. Your message comes straight to the two of us, the founders. We will reply within 30 days and do our best to put it right.</p>
       </details>
 
-      <p class="small">Last updated: <span class="todo">{updated}</span></p>
+      <p class="small">Last updated: {updated}</p>
     </div>
   </section>
 </Base>
@@ -108,5 +116,4 @@ const updated = '[To confirm: date we publish this]';
   details[open] { padding-bottom: 16px; }
   .text li { margin-bottom: 8px; }
   .small { font-size: 17px; color: var(--soft); margin-top: 40px; }
-  .todo { background: var(--sun); padding: 2px 6px; border-radius: 6px; font-weight: 700; }
 </style>
