@@ -4,6 +4,15 @@
 // Our brand name. Change it here and every page updates.
 export const brand = 'The Brave Class';
 
+// Why we're called The Brave Class (shown on the About page).
+export const brandStory = {
+  title: 'Why “The Brave Class”?',
+  paragraphs: [
+    'Trying something new with technology takes courage, especially when the news is full of scams and scary headlines.',
+    '“Brave” is our promise to help you lose that fear, one small step at a time, with plenty of laughs along the way. And “Class” is because learning should feel like a warm, friendly classroom again: a kind teacher, a small group, and no question too small.',
+  ],
+};
+
 export const nav = [
   { href: '/courses', label: 'Courses' },
   { href: '/about', label: 'About & values' },

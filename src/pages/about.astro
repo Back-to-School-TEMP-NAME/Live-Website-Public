@@ -1,13 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
-import { values, founders } from '../data/site.js';
+import { values, founders, brandStory } from '../data/site.js';
 ---
 <Base title="About & values" description="Why we started, who we are, and what we stand for.">
   <section class="band yellow">
     <div class="wrap">
       <h1>Why we started</h1>
       <p class="lead">People we love have been scammed, and the courses they tried taught AI in a work-only way that never explained the basics for everyday life. We want to change that.</p>
+    </div>
+  </section>
+
+  <section class="band panel">
+    <div class="wrap story">
+      <img src="/brand/logo-apple.svg" width="88" height="88" alt="" />
+      <div>
+        <h2>{brandStory.title}</h2>
+        {brandStory.paragraphs.map((p) => <p>{p}</p>)}
+      </div>
     </div>
   </section>
 
@@ -45,6 +55,10 @@ import { values, founders } from '../data/site.js';
 
 <style>
   .lead { font-size: 21px; }
+  .story { display: flex; gap: clamp(16px, 3vw, 32px); align-items: flex-start; }
+  .story img { flex: none; }
+  .story p:last-child { margin-bottom: 0; }
+  @media (max-width: 560px) { .story { flex-direction: column; } .story img { width: 64px; height: 64px; } }
   .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); }
   .values { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 10px; }
   .value { background: var(--panel); border-radius: 16px; padding: 16px; }
