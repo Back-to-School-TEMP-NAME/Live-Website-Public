@@ -9,10 +9,11 @@ const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
       <div>
         <h1>Join a free taster class</h1>
         <p class="lead">A short, friendly class on Zoom. Meet Johann and Roan, hear how our courses work, and see that your device is ready.</p>
+        <!-- TODO: replace "First dates coming soon" with the real taster dates. -->
+        <p class="dates">First dates coming soon</p>
         <ul>
           <li>About 15 to 20 minutes long</li>
-          <!-- TODO: replace "First dates coming soon" with the real taster dates. -->
-          <li>A new one every week or two. First dates coming soon.</li>
+          <li>A new one every week or two</li>
           <li>Nothing to pay, and you don't have to join a course afterwards</li>
           <li>Can't come? Check your device with Zoom's own free test at <a href="https://zoom.us/test">zoom.us/test</a></li>
         </ul>
@@ -80,6 +81,7 @@ const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
 <style>
   .lead { font-size: 21px; }
   .free { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+  .dates { width: fit-content; background: #fff; border-radius: 999px; padding: 8px 18px; font-weight: 700; }
   .pilot { font-size: 28px; margin-top: 32px; }
   ul { padding-left: 1.1em; margin: 0; }
   li { margin-bottom: 8px; }
