@@ -52,6 +52,7 @@ The site is hosted on [Netlify](https://www.netlify.com). The build settings are
 3. Netlify reads `netlify.toml` and fills in the build settings. Click **Deploy**.
 4. Every pull request then gets its own preview link, so the other founder can see the change before merging. Merging to `main` updates the live site.
    If a brand-new pull request's preview fails within seconds and the Netlify log says `git ref pull/…/head does not exist`, Netlify was too quick for GitHub. Open the failed deploy in Netlify and retry it.
+   For the same reason, a preview can say "ready" but show the version before your last change. If a change is missing after a refresh, retry the latest deploy in Netlify.
 5. Our domain, thebraveclass.com, is added in Netlify under **Domain management**.
 
 ## Still to do
