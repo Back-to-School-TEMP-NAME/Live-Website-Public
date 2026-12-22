@@ -8,6 +8,8 @@ interface Props {
   description?: string;
 }
 const { title, description = 'Small, live online classes in AI and scam safety for beginners.' } = Astro.props;
+// Show "Brave" in red in the logo wordmark.
+const [before, after] = brand.includes('Brave') ? brand.split('Brave') : [brand, null];
 const pageTitle = title ? `${title} · ${brand}` : brand;
 const current = Astro.url.pathname.replace(/\/$/, '');
 // The page's address on our real domain (set as `site` in astro.config.mjs),
@@ -32,8 +34,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <header>
       <div class="wrap bar">
         <a class="logo" href="/">
-          <svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 9c-3-5-11-4-11 4 0 8 7 14 11 14s11-6 11-14c0-8-8-9-11-4z" fill="#d93a3f"/><path d="M15 9c0-3 1-6 4-7" stroke="#1d2433" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
-          {brand}
+          <img src="/brand/logo-apple.svg" width="40" height="40" alt="" />
+          <span>{after === null ? brand : <>{before}<em>Brave</em>{after}</>}</span>
         </a>
         <nav aria-label="Main">
           {nav.map((item) => (
@@ -65,7 +67,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   .draft { background: var(--ink); color: #fff; font-size: 15px; text-align: center; padding: 8px 16px; }
   header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); padding-inline: max(5vw, 16px); }
   .bar { display: flex; align-items: center; gap: 12px 28px; flex-wrap: wrap; padding-block: 12px; }
-  .logo { font: 700 24px var(--font-head); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+  .logo { font: 700 24px var(--font-head); text-decoration: none; display: flex; align-items: center; gap: 10px; letter-spacing: -0.01em; }
+  .logo em { font-style: normal; color: var(--red-text); }
   nav { display: flex; align-items: center; gap: 4px 26px; flex-wrap: wrap; margin-left: auto; font-weight: 700; font-size: 18px; }
   nav a { text-decoration: none; padding: 8px 0; }
   nav a:hover, nav a[aria-current='page'] { text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--sun); }
