@@ -4,6 +4,9 @@
 // Our brand name. Change it here and every page updates.
 export const brand = 'The Brave Class';
 
+// Our shared inbox. Messages here reach both founders.
+export const contactEmail = 'hello@thebraveclass.com';
+
 // Why we're called The Brave Class (shown on the About page).
 export const brandStory = {
   title: 'Why “The Brave Class”?',
@@ -98,7 +101,7 @@ export const howWeMet = {
 };
 
 // Casual photos of the two of you together, shown under "How we met".
-// Put each file in public/images/ and write its path in src, e.g. '/images/together-1.jpg'.
+// Put each file in public/images/ and write its path in src below, e.g. '/images/together-1.jpg'.
 // Describe what's in each photo in alt, for people who can't see it.
 export const togetherPhotos = [
   { src: '', alt: '', label: 'Photo of you two together (travelling in Australia?)' },
@@ -118,7 +121,7 @@ export const values = [
 export const faqs = [
   { q: 'Do I need to know anything about computers?', a: "No. If you can use a smartphone, make a video call and send an email, you're ready. We ask about your level before the first class and set you up in a free 15-minute call." },
   { q: 'Will you ever ask for my passwords or bank details?', a: "Never. We'll never ask you to share your inbox or banking on screen either. All practice happens on safe dummy accounts and made-up scam messages." },
-  { q: 'What if I miss a class?', a: 'Every class is recorded, and you get a printable handout with the steps and screenshots.' },
+  { q: 'What if I miss a class?', a: 'Every class is recorded, and you can watch it again until your five-week course ends. You also get a printable handout with the steps and screenshots.' },
   { q: 'Can my son or daughter help me get started?', a: 'Yes. A family member is welcome to sit in on your first class, and many places are booked by adult children for their parents.' },
   { q: 'What does it cost, and can I get a refund?', a: 'The February pilot is free. Prices and the full refund policy will be published before the first paid class in March 2027, and they will always respect your rights under Australian consumer law.' },
   { q: 'Do I get a certificate?', a: 'Yes, our own certificate of completion. It shows you finished the course; it is not an accredited qualification.' },
