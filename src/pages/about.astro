@@ -24,7 +24,7 @@ import { values, founders, brandStory, howWeMet, togetherPhotos } from '../data/
   <section class="band">
     <div class="wrap">
       <h2>Meet the founders</h2>
-      <!-- Names, roles, bios, fun facts and photos are set in src/data/site.js (founders). -->
+      <!-- Names, roles, bios and photos are set in src/data/site.js (founders). -->
       <div class="founders">
         {founders.map((f) => (
           <article class="founder">
@@ -33,7 +33,6 @@ import { values, founders, brandStory, howWeMet, togetherPhotos } from '../data/
               <h3>{f.name}</h3>
               <p class="role">{f.role}</p>
               {f.bio ? <p>{f.bio}</p> : <p class="todo">[2 to 3 sentences about {f.name}, in your own words]</p>}
-              <p class="fun"><b>Fun fact:</b> {f.funFact || <span class="todo">[one fun fact about {f.name}]</span>}</p>
             </div>
           </article>
         ))}
@@ -101,7 +100,6 @@ import { values, founders, brandStory, howWeMet, togetherPhotos } from '../data/
   .founder h3 { margin-bottom: 4px; }
   .founder p { margin-bottom: 0.6em; }
   .role { color: var(--red-text); font-weight: 700; }
-  .fun { background: var(--panel); border-radius: 12px; padding: 10px 14px; }
   .todo { color: var(--soft); font-style: italic; }
   .together { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
   @media (max-width: 980px) { .founders { grid-template-columns: minmax(0, 1fr); } }

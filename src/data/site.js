@@ -77,21 +77,19 @@ export const photos = {
 };
 
 // The two founders. TODO (Johann and Roan): add a square headshot each
-// (at least 600x600px) and fill in bio and funFact in your own words.
+// (at least 600x600px) and fill in bio in your own words.
 // Empty text shows a placeholder on the About page.
 export const founders = [
   {
     name: 'Johann',
     role: 'Mainly teaches Stay safe online',
     bio: '', // 2 to 3 sentences: who you are, why you teach this
-    funFact: '', // one fun fact about you
     photo: '',
   },
   {
     name: 'Roan',
     role: 'Mainly teaches AI for everyday life',
     bio: '',
-    funFact: '',
     photo: '',
   },
 ];

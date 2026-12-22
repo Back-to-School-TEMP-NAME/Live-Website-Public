@@ -19,7 +19,7 @@ Most text (courses, values, FAQ, disclaimer) lives in `src/data/site.js`.
 ## Adding photos
 
 1. Put the photo in `public/images/`, e.g. `public/images/johann.jpg` (JPG, at least 600×600 px for founders, 1200 px wide for the big homepage photo).
-2. Open `src/data/site.js` and write the path, e.g. `photo: '/images/johann.jpg'`, plus the bio and fun fact for that founder.
+2. Open `src/data/site.js` and write the path, e.g. `photo: '/images/johann.jpg'`, plus the bio for that founder.
 3. Until a photo is set, the site shows a dashed placeholder box.
 
 Use real photos of us and our classes only, no stock photos of strangers.
