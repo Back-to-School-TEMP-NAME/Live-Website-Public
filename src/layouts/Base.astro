@@ -11,7 +11,7 @@ const { title, description = 'Small, live online classes in AI and scam safety f
 // Show "Brave" in red in the logo wordmark.
 const [before, after] = brand.includes('Brave') ? brand.split('Brave') : [brand, null];
 const pageTitle = title ? `${title} · ${brand}` : brand;
-const current = Astro.url.pathname.replace(/\/$/, '');
+const current = Astro.url.pathname.replace(/\/$/, '') || '/';
 // The page's address on our real domain (set as `site` in astro.config.mjs),
 // so search engines treat thebraveclass.com as the one true address.
 const canonical = new URL(Astro.url.pathname, Astro.site);

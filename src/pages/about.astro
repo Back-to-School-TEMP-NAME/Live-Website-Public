@@ -70,7 +70,12 @@ import { values, founders, brandStory, howWeMet, togetherPhotos } from '../data/
         </div>
         <div class="never">
           <b>What we'll never do</b>
-          <p>Ask for your passwords or bank details, make you share your inbox or banking on screen, or use fear to sell you something. You practise on safe dummy accounts.</p>
+          <ul>
+            <li>Ask for your passwords or bank details</li>
+            <li>Ask you to show your inbox or banking on screen</li>
+            <li>Use fear to sell you something</li>
+          </ul>
+          <p>In class, you practise on safe dummy accounts instead of your own.</p>
         </div>
       </div>
     </div>
@@ -89,6 +94,7 @@ import { values, founders, brandStory, howWeMet, togetherPhotos } from '../data/
   .value b { display: block; font-size: 20px; }
   .value span { font-size: 16px; color: var(--soft); }
   .never { margin-top: 22px; border-left: 6px solid var(--red); padding-left: 16px; }
+  .never ul { margin: 6px 0; padding-left: 1.1em; }
   .never p { margin: 4px 0 0; }
   .founders { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); margin-top: 20px; }
   .founder { display: grid; grid-template-columns: minmax(0, 200px) minmax(0, 1fr); gap: 20px; align-items: start; }

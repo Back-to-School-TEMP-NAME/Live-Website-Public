@@ -17,6 +17,7 @@ export const brandStory = {
 };
 
 export const nav = [
+  { href: '/', label: 'Home' },
   { href: '/courses', label: 'Courses' },
   { href: '/about', label: 'About & values' },
   { href: '/faq', label: 'FAQ' },
@@ -78,14 +79,14 @@ export const photos = {
 export const founders = [
   {
     name: 'Johann',
-    role: 'Teaches the Stay safe online course',
+    role: 'Mainly teaches Stay safe online',
     bio: '', // 2 to 3 sentences: who you are, why you teach this
     funFact: '', // one fun fact about you
     photo: '',
   },
   {
     name: 'Roan',
-    role: 'Teaches the AI for everyday life course',
+    role: 'Mainly teaches AI for everyday life',
     bio: '',
     funFact: '',
     photo: '',
@@ -121,10 +122,11 @@ export const values = [
 export const faqs = [
   { q: 'Do I need to know anything about computers?', a: "No. If you can use a smartphone, make a video call and send an email, you're ready. We ask about your level before the first class and set you up in a free 15-minute call." },
   { q: 'Will you ever ask for my passwords or bank details?', a: "Never. We'll never ask you to share your inbox or banking on screen either. All practice happens on safe dummy accounts and made-up scam messages." },
+  { q: 'What if my computer or tablet is too old?', a: "We'll find out together in your free setup call, before week 1, so there are no surprises on the day. If your device can't run Zoom, you can join on another one, such as a smartphone, a tablet or a family member's laptop. If nothing works, we'll tell you honestly before the course starts." },
   { q: 'What if I miss a class?', a: 'Every class is recorded, and you can watch it again until your five-week course ends. You also get a printable handout with the steps and screenshots.' },
   { q: 'Can my son or daughter help me get started?', a: 'Yes. A family member is welcome to sit in on your first class, and many places are booked by adult children for their parents.' },
   { q: 'What does it cost, and can I get a refund?', a: 'The February pilot is free. Prices and the full refund policy will be published before the first paid class in March 2027, and they will always respect your rights under Australian consumer law.' },
-  { q: 'Do I get a certificate?', a: 'Yes, our own certificate of completion. It shows you finished the course; it is not an accredited qualification.' },
+  { q: 'Do I get a certificate?', a: 'Yes, our own certificate of completion. It shows you finished the course, and you are welcome to share it with your family or your employer. It is not an accredited qualification.' },
   { q: 'Will this make me 100% safe from scams?', a: "No course can promise that, and we won't pretend otherwise. You'll learn the habits that stop most scams, and exactly what to do if something goes wrong." },
 ];
 
