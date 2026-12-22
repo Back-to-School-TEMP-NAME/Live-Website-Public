@@ -55,6 +55,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       <div class="wrap">
         <p><b>{brand}</b> · Live online classes in AI and scam safety for beginners</p>
         <p>{disclaimer}</p>
+        <p><a href="/privacy">Privacy policy</a></p>
       </div>
     </footer>
   </body>
@@ -72,4 +73,5 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   nav a.cta:hover, nav a.cta[aria-current='page'] { background: var(--red); color: #fff; text-decoration: none; }
   footer { background: var(--ink); color: #fff; font-size: 16px; }
   footer p { max-width: 80ch; }
+  footer a { color: #fff; }
 </style>

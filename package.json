@@ -10,12 +10,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Back-to-School-TEMP-NAME/website.git"
+    "url": "git+https://github.com/Back-to-School-TEMP-NAME/Live-Website-Public.git"
   },
   "bugs": {
-    "url": "https://github.com/Back-to-School-TEMP-NAME/website/issues"
+    "url": "https://github.com/Back-to-School-TEMP-NAME/Live-Website-Public/issues"
   },
-  "homepage": "https://github.com/Back-to-School-TEMP-NAME/website#readme",
+  "homepage": "https://github.com/Back-to-School-TEMP-NAME/Live-Website-Public#readme",
   "dependencies": {
     "astro": "^5.13.2"
   },

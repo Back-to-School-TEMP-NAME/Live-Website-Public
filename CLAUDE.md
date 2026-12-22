@@ -5,7 +5,7 @@ This repo is the website for a small teaching business with one brand and two li
 ## This repo is public
 
 - Anyone can read this repo, including its full history. Never put business notes, course modules, prices that aren't live yet, personal details or secrets here.
-- The founders' business notes (audience, plans, policies) are in the private repo `Back-to-School-TEMP-NAME/course-website`. Read its `CLAUDE.md` before writing page text, if that repo is available to you.
+- The founders' business notes (audience, plans, policies) are in the private repo `Back-to-School-TEMP-NAME/Course-Materials-Private`. Read its `CLAUDE.md` before writing page text, if that repo is available to you.
 
 ## Audience
 
