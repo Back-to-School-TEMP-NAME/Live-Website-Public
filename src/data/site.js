@@ -77,19 +77,19 @@ export const photos = {
 };
 
 // The two founders, in their own words.
-// TODO (Johann and Roan): add a square headshot each (at least 600x600px).
+// Headshots are square (at least 600x600px) in public/images/.
 export const founders = [
   {
     name: 'Johann',
     role: 'Mainly teaches Stay safe online',
     bio: "Hi, I'm Johann! I'm from Berlin, Germany, and I'm currently traveling the world with my friend Roan. He's helping me improve my surfing (the waves are still winning), while he's still figuring out how to beat me at chess. I love sports, cooking and a good laugh with friends, and I bring that same energy to teaching you how to stay safe online.",
-    photo: '',
+    photo: '/images/johann.jpg',
   },
   {
     name: 'Roan',
     role: 'Mainly teaches AI for everyday life',
     bio: "Toronto-born, I've tried everything from hockey to Muay Thai to skydiving. These days it's surfing, and teaching Johann to surf. Don't worry, my AI lessons go much better.",
-    photo: '',
+    photo: '/images/roan.jpg',
   },
 ];
 
@@ -115,9 +115,9 @@ export const ourStory = [
 // Put each file in public/images/ and write its path in src below, e.g. '/images/together-1.jpg'.
 // Describe what's in each photo in alt, for people who can't see it.
 export const togetherPhotos = [
-  { src: '', alt: '', label: 'Photo of you two together (travelling in Australia?)' },
-  { src: '', alt: '', label: 'Photo of you two together (just being yourselves)' },
-  { src: '', alt: '', label: 'Photo of you two together (planning or teaching)' },
+  { src: '/images/together-wakeboarding.jpg', alt: 'The two of us and a friend in helmets and life vests, holding wakeboards outside Cairns Wake Park', label: 'Wakeboarding in Cairns' },
+  { src: '/images/together-work.jpg', alt: 'The two of us and two co-workers in bright work shirts and sun hats on a building site', label: 'At work in northern Australia' },
+  { src: '/images/together-surfing.jpg', alt: "Roan and Johann on the beach with their surfboards, smiling, arms around each other's shoulders", label: 'Surfing together' },
 ];
 
 export const values = [

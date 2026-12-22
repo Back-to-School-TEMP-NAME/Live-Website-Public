@@ -56,7 +56,8 @@ The site is hosted on [Netlify](https://www.netlify.com). The build settings are
 
 ## Still to do
 
-- [ ] Add real founder photos and intros, and the big homepage photo (see "Adding photos")
+- [x] Add real founder photos and intros
+- [ ] Add the big homepage photo of one of us teaching (see "Adding photos")
 - [ ] Connect the sign-up form to MailerLite
 - [x] Fill in the "To confirm" parts of the privacy policy (`src/pages/privacy.astro`)
 - [ ] Add the final refund policy
