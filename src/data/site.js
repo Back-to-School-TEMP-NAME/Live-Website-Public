@@ -76,33 +76,42 @@ export const photos = {
   heroAlt: 'One of our founders teaching a live online class',
 };
 
-// The two founders. TODO (Johann and Roan): add a square headshot each
-// (at least 600x600px) and fill in bio in your own words.
-// Empty text shows a placeholder on the About page.
+// The two founders, in their own words.
+// TODO (Johann and Roan): add a square headshot each (at least 600x600px).
 export const founders = [
   {
     name: 'Johann',
     role: 'Mainly teaches Stay safe online',
-    bio: '', // 2 to 3 sentences: who you are, why you teach this
+    bio: "Hi, I'm Johann! I'm from Berlin, Germany, and I'm currently traveling the world with my friend Roan. He's helping me improve my surfing (the waves are still winning), while he's still figuring out how to beat me at chess. I love sports, cooking and a good laugh with friends, and I bring that same energy to teaching you how to stay safe online.",
     photo: '',
   },
   {
     name: 'Roan',
     role: 'Mainly teaches AI for everyday life',
-    bio: '',
+    bio: "Toronto-born, I've tried everything from hockey to Muay Thai to skydiving. These days it's surfing, and teaching Johann to surf. Don't worry, my AI lessons go much better.",
     photo: '',
   },
 ];
 
-// "How we met" on the About page. TODO (Johann and Roan): write the story
-// in your own words, 1 to 3 short paragraphs. Empty shows a placeholder.
-export const howWeMet = {
-  title: 'How we met',
-  lead: 'We met while each of us was solo travelling around Australia.',
-  paragraphs: [],
-};
+// The founders' story on the About page, in their own words.
+export const ourStory = [
+  {
+    title: 'How we met',
+    paragraphs: [
+      'We met in a hostel in Cairns, both running low on money, both looking for work, and both having far too much fun. It started with some very competitive games of chess. Then we found a wakeboarding park nearby, and with our money running out, we made the wise decision to go several times a week.',
+      'It turned out to be our best idea. After one long session, we walked over to a building site, asked the workers if anyone was hiring, and emailed every company they named that same night. One answered: a drilling company in a town of 7,000 people. Before long we were sharing a little house in the middle of northern Australia.',
+    ],
+  },
+  {
+    title: 'How The Brave Class began',
+    paragraphs: [
+      "For six months we worked hard and talked constantly, which our co-workers weren't always thrilled about. We dreamed up idea after idea, until we landed on one: teaching people AI for everyday life and how to stay safe online.",
+      "Around then, our family and friends were taking AI courses for work and coming away with more questions than answers. We'd both found school harder than most, so we knew that feeling. It's like jumping into advanced maths without the basics: you might follow along, but you'll never use it in real life. We wanted to start with the basics and leave no question unanswered. That's why we started The Brave Class.",
+    ],
+  },
+];
 
-// Casual photos of the two of you together, shown under "How we met".
+// Casual photos of the two of you together, shown under your story.
 // Put each file in public/images/ and write its path in src below, e.g. '/images/together-1.jpg'.
 // Describe what's in each photo in alt, for people who can't see it.
 export const togetherPhotos = [
