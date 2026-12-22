@@ -26,8 +26,11 @@ export const nav = [
 
 export const pilot = 'Free pilot classes start February 2027 · 8 to 10 people per class · in English';
 
+// Shown under "How it works", before the steps.
+export const taster = "Start with a free taster class on Zoom: meet us, hear how our courses work, and check that your device is ready. There's nothing to pay. Then, when you join a course, you get:";
+
 export const steps = [
-  { title: 'A free setup call', text: '15 minutes before week 1. We help you get into Zoom on your own device, step by step.' },
+  { title: 'A setup call', text: '15 minutes, just for you, before the first class. We help you get into Zoom on your own device, step by step.' },
   { title: 'Five live classes', text: 'One a week, 60 to 90 minutes, with 8 to 10 people. We show each step, you do it, we check together.' },
   { title: 'Recording and handout', text: 'Every class is recorded, and you get a printable sheet with screenshots. Homework is optional.' },
   { title: 'Help afterwards', text: 'Refresher emails and quick warnings about new scams, so you stay up to date.' },
@@ -120,12 +123,14 @@ export const values = [
 ];
 
 export const faqs = [
-  { q: 'Do I need to know anything about computers?', a: "No. If you can use a smartphone, make a video call and send an email, you're ready. We ask about your level before the first class and set you up in a free 15-minute call." },
+  { q: 'Do I need to know anything about computers?', a: "No. If you can use a smartphone, make a video call and send an email, you're ready. We ask about your level before the first class, and once you've joined a course we set you up in a 15-minute call." },
   { q: 'Will you ever ask for my passwords or bank details?', a: "Never. We'll never ask you to share your inbox or banking on screen either. All practice happens on safe dummy accounts and made-up scam messages." },
-  { q: 'What if my computer or tablet is too old?', a: "We'll find out together in your free setup call, before week 1, so there are no surprises on the day. If your device can't run Zoom, you can join on another one, such as a smartphone, a tablet or a family member's laptop. If nothing works, we'll tell you honestly before the course starts." },
+  { q: 'What happens in the free taster class?', a: "It's a short, live class on Zoom. You meet us, Johann and Roan, and hear how our courses work. It also shows you whether your device works with Zoom. We hold one every week or two, there's nothing to pay, and you don't have to join a course afterwards." },
+  { q: "What if I can't make the taster class?", a: "Come to the next one, a week or two later. You can also check your device yourself with Zoom's own free test. If the sound and picture work, you're ready. If they don't, email us and we'll do a quick 5-minute check together.", link: { href: 'https://zoom.us/test', label: "Open Zoom's free test (zoom.us/test)" } },
+  { q: 'What if my computer or tablet is too old?', a: "The free taster class or Zoom's free test will usually show you before you pay anything. If your device can't run Zoom, you can join on another one, such as a smartphone, a tablet or a family member's laptop. And if you've paid and your device still can't run the classes after your setup call, we'll refund you in full." },
   { q: 'What if I miss a class?', a: 'Every class is recorded, and you can watch it again until your five-week course ends. You also get a printable handout with the steps and screenshots.' },
   { q: 'Can my son or daughter help me get started?', a: 'Yes. A family member is welcome to sit in on your first class, and many places are booked by adult children for their parents.' },
-  { q: 'What does it cost, and can I get a refund?', a: 'The February pilot is free. Prices and the full refund policy will be published before the first paid class in March 2027, and they will always respect your rights under Australian consumer law.' },
+  { q: 'What does it cost, and can I get a refund?', a: "Our taster classes and the February pilot are free. Prices and the full refund policy will be published before the first paid class in March 2027, and they will always respect your rights under Australian consumer law. One promise we can make now: if your device can't run the classes after your setup call, we'll refund you in full." },
   { q: 'Do I get a certificate?', a: 'Yes, our own certificate of completion. It shows you finished the course, and you are welcome to share it with your family or your employer. It is not an accredited qualification.' },
   { q: 'Will this make me 100% safe from scams?', a: "No course can promise that, and we won't pretend otherwise. You'll learn the habits that stop most scams, and exactly what to do if something goes wrong." },
 ];

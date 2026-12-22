@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
 import TrustStrip from '../components/TrustStrip.astro';
 import CourseCard from '../components/CourseCard.astro';
-import { pilot, steps, courses, photos, founders } from '../data/site.js';
+import { pilot, taster, steps, courses, photos, founders } from '../data/site.js';
 ---
 <Base>
   <section class="band yellow">
@@ -29,6 +29,7 @@ import { pilot, steps, courses, photos, founders } from '../data/site.js';
   <section class="band">
     <div class="wrap">
       <h2>How it works</h2>
+      <p class="intro">{taster}</p>
       <div class="steps">
         {steps.map((s) => (
           <div class="step"><b>{s.title}</b><span>{s.text}</span></div>
@@ -66,7 +67,7 @@ import { pilot, steps, courses, photos, founders } from '../data/site.js';
 
   <section class="band yellow">
     <div class="wrap cta">
-      <h2>Try it for free in February 2027</h2>
+      <h2>Come and meet us in a free taster class</h2>
       <a class="btn" href="/free-class">Book a free class</a>
     </div>
   </section>
@@ -80,6 +81,7 @@ import { pilot, steps, courses, photos, founders } from '../data/site.js';
   .hero-photo { position: relative; }
   .badge { position: absolute; left: 20px; bottom: 20px; right: 20px; width: fit-content; display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 999px; padding: 8px 18px; font-weight: 700; font-size: 16px; box-shadow: 0 6px 18px rgba(29, 36, 51, 0.15); }
   .dot { flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--red); }
+  .intro { max-width: 70ch; }
   .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
   .step { border-top: 6px solid var(--sun); padding-top: 14px; }
   .step b { display: block; font: 700 21px var(--font-head); margin-bottom: 4px; }

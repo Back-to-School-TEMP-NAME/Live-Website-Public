@@ -3,12 +3,19 @@ import Base from '../layouts/Base.astro';
 import { disclaimer, contactEmail } from '../data/site.js';
 const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
 ---
-<Base title="Free class" description="Join a free five-week pilot class in February 2027.">
+<Base title="Free class" description="Meet us in a free taster class on Zoom, or join our free five-week pilot course in February 2027.">
   <section class="band yellow">
     <div class="wrap free">
       <div>
-        <h1>Join a free pilot class</h1>
-        <p class="lead">In February 2027 we're running our first course for free with a small group. In return, we ask for your honest feedback.</p>
+        <h1>Join a free taster class</h1>
+        <p class="lead">A short, friendly class on Zoom. Meet Johann and Roan, hear how our courses work, and see that your device is ready.</p>
+        <ul>
+          <li>A new one every week or two</li>
+          <li>Nothing to pay, and you don't have to join a course afterwards</li>
+          <li>Can't come? Check your device with Zoom's own free test at <a href="https://zoom.us/test">zoom.us/test</a></li>
+        </ul>
+        <h2 class="pilot">Or join our free pilot course</h2>
+        <p>In February 2027 we're running our first course for free with a small group. In return, we ask for your honest feedback.</p>
         <ul>
           <li>Free, live, 5 weeks, 8 to 10 people</li>
           <li>A family member may sit in on your first class</li>
@@ -21,6 +28,12 @@ const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
       <form id="signup" data-email={contactEmail} novalidate>
         <label for="name">Your first name<input id="name" name="name" autocomplete="given-name" required /></label>
         <label for="email">Email address<input id="email" name="email" type="email" autocomplete="email" required /></label>
+        <label for="class">What would you like to join?
+          <select id="class" name="class">
+            <option>A free taster class</option>
+            <option>The free five-week pilot course (February 2027)</option>
+          </select>
+        </label>
         <label for="device">What will you join on?
           <select id="device" name="device">
             <option>Computer or laptop</option>
@@ -65,6 +78,7 @@ const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
 <style>
   .lead { font-size: 21px; }
   .free { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+  .pilot { font-size: 28px; margin-top: 32px; }
   ul { padding-left: 1.1em; margin: 0; }
   li { margin-bottom: 8px; }
   form { background: #fff; border-radius: 20px; padding: clamp(20px, 3vw, 32px); display: grid; gap: 16px; }

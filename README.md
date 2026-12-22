@@ -59,4 +59,5 @@ The site is hosted on [Netlify](https://www.netlify.com). The build settings are
 - [ ] Connect the sign-up form to MailerLite
 - [x] Fill in the "To confirm" parts of the privacy policy (`src/pages/privacy.astro`)
 - [ ] Add the final refund policy
-- [ ] Connect Netlify (see "Putting the site online") and add our own domain
+- [x] Connect Netlify (see "Putting the site online") and add our own domain
+- [ ] Set the dates for the free taster classes
