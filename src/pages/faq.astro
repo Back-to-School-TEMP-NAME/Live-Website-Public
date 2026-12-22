@@ -1,12 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
-import { faqs, disclaimer } from '../data/site.js';
+import { faqs, disclaimer, contactEmail } from '../data/site.js';
 ---
 <Base title="FAQ" description="Answers to common questions about our classes, safety, refunds and certificates.">
   <section class="band yellow">
     <div class="wrap">
       <h1>Questions people ask</h1>
-      <p class="lead">Can't find your question? Ask us in the free class, there are no silly questions.</p>
+      <p class="lead">Can't find your question? Email us at <a href={`mailto:${contactEmail}`}>{contactEmail}</a>. There are no silly questions.</p>
     </div>
   </section>
 

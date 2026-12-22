@@ -56,7 +56,7 @@ import { pilot, steps, courses, photos, founders } from '../data/site.js';
           <div>
             <Photo src={f.photo} alt={f.name ? `Photo of ${f.name}` : 'Founder photo'} label="Founder photo" ratio="1 / 1" />
             <b>{f.name || '[Founder name]'}</b>
-            <span class="muted">{f.bio || '[One line about you]'}</span>
+            <span class="muted">{f.role}</span>
           </div>
         ))}
       </div>

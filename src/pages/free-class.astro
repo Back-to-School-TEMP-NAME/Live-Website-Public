@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { disclaimer } from '../data/site.js';
+import { disclaimer, contactEmail } from '../data/site.js';
 const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
 ---
 <Base title="Free class" description="Join a free five-week pilot class in February 2027.">
@@ -18,7 +18,7 @@ const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
       </div>
 
       <!-- TODO: connect this form to MailerLite (or another email tool) so sign-ups reach us. -->
-      <form id="signup" novalidate>
+      <form id="signup" data-email={contactEmail} novalidate>
         <label for="name">Your first name<input id="name" name="name" autocomplete="given-name" required /></label>
         <label for="email">Email address<input id="email" name="email" type="email" autocomplete="email" required /></label>
         <label for="device">What will you join on?
@@ -58,7 +58,7 @@ const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
       msg.textContent = 'Please add your first name and a valid email address.';
       return;
     }
-    msg.textContent = 'Thank you! This form is not connected yet, so nothing was sent.';
+    msg.textContent = `Thank you! This form is not connected yet, so nothing was sent. Please email us at ${form.dataset.email} instead.`;
   });
 </script>
 
