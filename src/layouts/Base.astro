@@ -6,8 +6,10 @@ import { brand, contactEmail, nav, disclaimer } from '../data/site.js';
 interface Props {
   title?: string;
   description?: string;
+  /** Keep this page out of search results. */
+  hidden?: boolean;
 }
-const { title, description = 'Small, live online classes in AI and scam safety for beginners.' } = Astro.props;
+const { title, description = 'Small, live online classes in AI and scam safety for beginners.', hidden = false } = Astro.props;
 // Show "Brave" in red in the logo wordmark.
 const [before, after] = brand.includes('Brave') ? brand.split('Brave') : [brand, null];
 const pageTitle = title ? `${title} · ${brand}` : brand;
@@ -24,6 +26,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {hidden && <meta name="robots" content="noindex" />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
