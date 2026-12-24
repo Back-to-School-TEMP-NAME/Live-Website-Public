@@ -82,7 +82,7 @@ export const founders = [
   {
     name: 'Johann',
     role: 'Mainly teaches Stay safe online',
-    bio: "Hi, I'm Johann! I'm from Berlin, Germany, and I'm currently traveling the world with my friend Roan. He's helping me improve my surfing (the waves are still winning), while he's still figuring out how to beat me at chess. I love sports, cooking and a good laugh with friends, and I bring that same energy to teaching you how to stay safe online.",
+    bio: "I'm from Berlin, Germany, and I'm currently traveling the world with my friend Roan. He's helping me improve my surfing (the waves are still winning), while he's still figuring out how to beat me at chess. I love sports, cooking and a good laugh with friends, and I bring that same energy to teaching you how to stay safe online.",
     photo: '/images/johann.jpg',
   },
   {
