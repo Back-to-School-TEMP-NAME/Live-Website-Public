@@ -1,0 +1,14 @@
+---
+// Where people land after clicking the button in MailerLite's confirmation email.
+// Set in MailerLite: our form > Double opt-in > Confirmation thank you page > "Or use your own landing page".
+import Base from '../layouts/Base.astro';
+import { contactEmail } from '../data/site.js';
+---
+<Base title="You're confirmed" description="Your sign-up is confirmed." hidden>
+  <section class="band yellow">
+    <div class="wrap">
+      <h1>Thank you, you're confirmed!</h1>
+      <p class="lead">We'll email you soon with the next steps. Any questions? Write to us at <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.</p>
+    </div>
+  </section>
+</Base>

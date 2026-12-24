@@ -2,13 +2,30 @@
 import Base from '../layouts/Base.astro';
 import { disclaimer, contactEmail } from '../data/site.js';
 const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
+
+// Our MailerLite form, "Website Sign Up". It adds people to the "Free Taster Class" group.
+// MailerLite then emails them a link to confirm (double opt-in), which leads to /confirmed.
+// Each name="fields[...]" below must match a field on that form in MailerLite.
+const signupUrl = 'https://assets.mailerlite.com/jsonp/2885657/forms/207722779135444814/subscribe';
+// MailerLite's public key for Google's "I'm not a robot" check. It isn't a secret.
+const recaptchaKey = '6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD';
 ---
-<Base title="Free class" description="Join a free five-week pilot class in February 2027.">
+<Base title="Free class" description="Meet us in a free taster class on Zoom, or join our free five-week pilot course in February 2027.">
   <section class="band yellow">
     <div class="wrap free">
       <div>
-        <h1>Join a free pilot class</h1>
-        <p class="lead">In February 2027 we're running our first course for free with a small group. In return, we ask for your honest feedback.</p>
+        <h1>Join a free taster class</h1>
+        <p class="lead">A short, friendly class on Zoom. Meet Johann and Roan, hear how our courses work, and see that your device is ready.</p>
+        <!-- TODO: replace "First dates coming soon" with the real taster dates. -->
+        <p class="dates">First dates coming soon</p>
+        <ul>
+          <li>About 15 to 20 minutes long</li>
+          <li>A new one every week or two</li>
+          <li>Nothing to pay, and you don't have to join a course afterwards</li>
+          <li>Can't come? Check your device with Zoom's own free test at <a href="https://zoom.us/test">zoom.us/test</a></li>
+        </ul>
+        <h2 class="pilot">Or join our free pilot course</h2>
+        <p>In February 2027 we're running our first course for free with a small group. In return, we ask for your honest feedback, good or bad. And if you enjoy it, please tell a friend.</p>
         <ul>
           <li>Free, live, 5 weeks, 8 to 10 people</li>
           <li>A family member may sit in on your first class</li>
@@ -17,31 +34,53 @@ const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
         </ul>
       </div>
 
-      <!-- TODO: connect this form to MailerLite (or another email tool) so sign-ups reach us. -->
-      <form id="signup" data-email={contactEmail} novalidate>
-        <label for="name">Your first name<input id="name" name="name" autocomplete="given-name" required /></label>
-        <label for="email">Email address<input id="email" name="email" type="email" autocomplete="email" required /></label>
-        <label for="device">What will you join on?
-          <select id="device" name="device">
-            <option>Computer or laptop</option>
-            <option>Tablet / iPad</option>
-            <option>Smartphone</option>
-            <option>Not sure yet</option>
-          </select>
-        </label>
-        <fieldset>
-          <legend>How comfortable are you with technology today?</legend>
-          <div class="scale">
-            {levels.map((l, i) => (
-              <label><input type="radio" name="level" value={i + 1} checked={i === 1} />{l}</label>
-            ))}
+      <div class="card">
+        <form id="signup" action={signupUrl} method="post" data-email={contactEmail} novalidate>
+          <div>
+            <h2 class="form-title">Save your free spot</h2>
+            <p class="intro">Leave your details and we'll email you the dates.</p>
           </div>
-        </fieldset>
-        <p class="small">We use your name and email to arrange your free class, and only send you other news if you say yes. We never ask for passwords or bank details. Read our <a href="/privacy">privacy policy</a>.</p>
-        <p class="small">{disclaimer}</p>
-        <button class="btn" type="submit">Book my free class</button>
-        <div id="msg" role="status"></div>
-      </form>
+          <label for="name">Your first name<input id="name" name="fields[name]" autocomplete="given-name" required /></label>
+          <label for="email">Email address<input id="email" name="fields[email]" type="email" autocomplete="email" required /></label>
+          <label for="class">What would you like to join?
+            <select id="class" name="fields[class_choice]" required>
+              <option value="Free taster class">A free taster class</option>
+              <option value="Free pilot course, February 2027">The free five-week pilot course (February 2027)</option>
+            </select>
+          </label>
+          <label for="device">What will you join on?
+            <select id="device" name="fields[device]">
+              <option value="">Choose one</option>
+              <option>Computer or laptop</option>
+              <option>Tablet / iPad</option>
+              <option>Smartphone</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <fieldset>
+            <legend>How comfortable are you with technology today?</legend>
+            <div class="scale">
+              {levels.map((l, i) => (
+                <label><input type="radio" name="fields[tech_confidence]" value={i + 1} />{l}</label>
+              ))}
+            </div>
+          </fieldset>
+          <!-- Google's check only loads once someone starts filling in the form. The privacy policy says so. -->
+          <div class="robot"><div class="g-recaptcha" data-sitekey={recaptchaKey}></div></div>
+          <input type="hidden" name="ml-submit" value="1" />
+          <input type="hidden" name="anticsrf" value="true" />
+          <p class="small">We use your details to arrange your free class, and only send you other news if you say yes. We never ask for passwords or bank details. Read our <a href="/privacy">privacy policy</a>.</p>
+          <p class="small">{disclaimer}</p>
+          <button class="btn" type="submit">Book my free spot!</button>
+          <div id="msg" role="alert"></div>
+          <noscript><p>This form needs JavaScript. Please email us at <a href={`mailto:${contactEmail}`}>{contactEmail}</a> instead.</p></noscript>
+        </form>
+        <div id="done" tabindex="-1" hidden>
+          <h2 class="form-title">Thank you! One more step</h2>
+          <p>We've just sent you an email. Please open it and click the button to confirm your spot. If you can't see it, look in your spam or junk folder.</p>
+          <p>After that, we'll email you soon with the next steps.</p>
+        </div>
+      </div>
     </div>
   </section>
 </Base>
@@ -49,32 +88,93 @@ const levels = ['1 · Nervous', '2', '3', '4', '5 · Confident'];
 <script>
   const form = document.getElementById('signup') as HTMLFormElement;
   const msg = document.getElementById('msg') as HTMLDivElement;
-  form.addEventListener('submit', (e) => {
+  const done = document.getElementById('done') as HTMLDivElement;
+  const button = form.querySelector('button') as HTMLButtonElement;
+  const buttonText = button.textContent;
+
+  const say = (text: string) => {
+    msg.textContent = text;
+    msg.style.display = text ? 'block' : 'none';
+  };
+
+  // Load Google's "I'm not a robot" check the first time someone uses the form.
+  let robotCheckAdded = false;
+  const addRobotCheck = () => {
+    if (robotCheckAdded) return;
+    robotCheckAdded = true;
+    form.classList.add('in-use');
+    const script = document.createElement('script');
+    script.src = 'https://www.google.com/recaptcha/api.js';
+    script.async = true;
+    script.onerror = () => { robotCheckAdded = false; };
+    document.head.append(script);
+  };
+  form.addEventListener('focusin', (e) => {
+    // Not for the button: making room for the box would move it while it's being pressed.
+    if (e.target !== button) addRobotCheck();
+  });
+  form.addEventListener('input', addRobotCheck);
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const name = (form.elements.namedItem('name') as HTMLInputElement).value.trim();
-    const email = (form.elements.namedItem('email') as HTMLInputElement).value.trim();
-    msg.style.display = 'block';
+    addRobotCheck();
+    const data = new FormData(form);
+    const name = String(data.get('fields[name]') ?? '').trim();
+    const email = String(data.get('fields[email]') ?? '').trim();
     if (!name || !/.+@.+\..+/.test(email)) {
-      msg.textContent = 'Please add your first name and a valid email address.';
+      say('Please add your first name and a valid email address.');
       return;
     }
-    msg.textContent = `Thank you! This form is not connected yet, so nothing was sent. Please email us at ${form.dataset.email} instead.`;
+    if (!data.get('g-recaptcha-response')) {
+      say('Please tick the "I\'m not a robot" box, then press the button again.');
+      return;
+    }
+
+    say('');
+    button.disabled = true;
+    button.textContent = 'Sending…';
+    try {
+      const reply = await fetch(form.action, { method: 'POST', body: data });
+      const result = await reply.json();
+      if (!result.success) throw new Error('MailerLite did not accept the sign-up');
+      form.hidden = true;
+      done.hidden = false;
+      done.focus();
+    } catch {
+      say(`Sorry, that didn't work. Please try again, or email us at ${form.dataset.email} and we'll book you in.`);
+      (window as any).grecaptcha?.reset();
+    } finally {
+      button.disabled = false;
+      button.textContent = buttonText;
+    }
   });
 </script>
 
 <style>
   .lead { font-size: 21px; }
   .free { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+  .dates { width: fit-content; background: #fff; border-radius: 999px; padding: 8px 18px; font-weight: 700; }
+  .pilot { font-size: 28px; margin-top: 32px; }
   ul { padding-left: 1.1em; margin: 0; }
   li { margin-bottom: 8px; }
-  form { background: #fff; border-radius: 20px; padding: clamp(20px, 3vw, 32px); display: grid; gap: 16px; }
+  .card { background: #fff; border-radius: 20px; padding: clamp(20px, 3vw, 32px); }
+  form { display: grid; gap: 16px; }
+  form[hidden] { display: none; }
+  .form-title { font-size: 28px; margin: 0 0 6px; }
+  .intro { margin: 0; }
+  #done { scroll-margin-top: 200px; }
+  #done:focus { outline: none; }
   label, legend { font-weight: 800; display: grid; gap: 6px; font-size: 18px; }
   fieldset { border: 0; padding: 0; margin: 0; }
-  legend { margin-bottom: 6px; }
+  legend { padding: 0; margin-bottom: 6px; }
   input, select { font: inherit; font-size: 18px; padding: 12px 14px; border: 2px solid #c9c2ad; border-radius: 12px; background: #fff; color: var(--ink); min-height: 52px; width: 100%; }
   .scale { display: flex; gap: 8px; flex-wrap: wrap; }
   .scale label { font-weight: 600; display: flex; align-items: center; gap: 6px; border: 2px solid #c9c2ad; border-radius: 12px; padding: 8px 14px; min-height: 48px; cursor: pointer; }
   .scale input { width: auto; min-height: 0; }
+  /* Google's box is always 304 x 78px. Make room for it once the form is in use, and shrink it on very small phones. */
+  .robot { display: none; }
+  .in-use .robot { display: block; min-height: 78px; }
+  @media (max-width: 385px) { .in-use .robot { min-height: 61px; } .robot > :global(*) { transform: scale(0.78); transform-origin: 0 0; } }
   .small { font-size: 14px; color: var(--soft); margin: 0; }
   #msg { display: none; background: var(--panel); border-radius: 12px; padding: 14px; font-weight: 600; }
   @media (max-width: 820px) { .free { grid-template-columns: minmax(0, 1fr); } }

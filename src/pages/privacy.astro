@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import { brand } from '../data/site.js';
 
 const contactEmail = 'hello@thebraveclass.com';
-const updated = '23 December 2026';
+const updated = '24 December 2026';
 ---
 <Base title="Privacy policy" description="What personal information we collect, why, and how we look after it.">
   <section class="band yellow">
@@ -35,11 +35,12 @@ const updated = '23 December 2026';
         <p>When you book a free class, we ask for:</p>
         <ul>
           <li>your first name and email address</li>
+          <li>which free class you would like to join</li>
           <li>the device you will join on, and how comfortable you feel with technology, so we can pitch the class at the right level</li>
         </ul>
         <p>If you join a course, we may also have:</p>
         <ul>
-          <li>anything you choose to tell us in emails, calls or classes</li>
+          <li>anything you choose to tell us in emails, calls, classes or feedback</li>
           <li>your face, voice and name as they appear in class recordings (you can keep your camera off if you prefer)</li>
         </ul>
         <p>We never ask for passwords, bank details or card numbers. In class, you practise on safe dummy accounts, never your real ones.</p>
@@ -50,6 +51,7 @@ const updated = '23 December 2026';
           <li>To arrange your free class and set-up call, and send you the joining link</li>
           <li>To send you class reminders, recordings and handouts</li>
           <li>To answer your questions</li>
+          <li>To make our classes better, using your feedback. We only share your words with others, such as on this website, if you have said yes.</li>
           <li>To send you news about new classes, but only if you have said yes. Every email has an unsubscribe link.</li>
         </ul>
       </details>
@@ -62,6 +64,7 @@ const updated = '23 December 2026';
         <p>We use a few trusted services to run the website and classes. They only get what they need to do their job. Most of them keep information outside Australia, so here is where each one keeps it:</p>
         <ul>
           <li><b>MailerLite</b> keeps our email list, runs the booking form and sends our emails. It keeps your name and email address in Europe (in the Netherlands or Germany).</li>
+          <li><b>Google</b> runs the "I'm not a robot" box on our booking form, which stops spam.</li>
           <li><b>Zoho Mail</b> holds our business email inbox, so it keeps any emails you send us. It keeps them in the United States.</li>
           <li><b>Zoom</b> runs the live classes and recordings. Zoom is an American company and usually keeps recordings in the United States.</li>
           <li><b>Netlify</b> hosts this website. It is an American company and may keep simple visit records, such as your device's internet address, in the United States and other countries.</li>
@@ -79,13 +82,13 @@ const updated = '23 December 2026';
       </details>
       <details>
         <summary>Cookies and tracking</summary>
-        <p>This website does not use cookies, advertising trackers or visitor analytics. If that ever changes, we will update this page first.</p>
+        <p>Our website has no ads and doesn't track you. The only exception is the "I'm not a robot" box on our booking form, which is run by Google to stop spam.</p>
       </details>
       <details>
         <summary>Keeping it safe</summary>
         <ul>
-          <li>Every account that holds your details has a strong password and two-step login. That means signing in needs a code from our phone as well as the password.</li>
-          <li>Only the two founders can get into those accounts.</li>
+          <li>We use several layers of security to protect your information.</li>
+          <li>In our team, only the two founders can see your details.</li>
           <li>We share each class recording only with the people in that class.</li>
           <li>We delete details when we no longer need them, and recordings once your course ends.</li>
           <li>No system is perfectly safe. If something ever goes wrong with your details, we will tell you as soon as we can and explain what we are doing about it.</li>
@@ -93,11 +96,11 @@ const updated = '23 December 2026';
       </details>
       <details>
         <summary>Seeing, changing or deleting your details</summary>
-        <p>Email us at <a href={`mailto:${contactEmail}`}>{contactEmail}</a> and we will reply within 30 days. To stop our emails, click "unsubscribe" at the bottom of any email.</p>
+        <p>Email us at <a href={`mailto:${contactEmail}`}>{contactEmail}</a> and we will reply to you at the earliest opportunity. To stop our emails, click "unsubscribe" at the bottom of any email.</p>
       </details>
       <details>
         <summary>Worried about how we have handled your details?</summary>
-        <p>Please tell us at <a href={`mailto:${contactEmail}`}>{contactEmail}</a>. Your message comes straight to the two of us, the founders. We will reply within 30 days and do our best to put it right.</p>
+        <p>Please tell us at <a href={`mailto:${contactEmail}`}>{contactEmail}</a>. Your message comes straight to the two of us, the founders. We will reply to you at the earliest opportunity and do our best to put it right.</p>
       </details>
 
       <p class="small">Last updated: {updated}</p>

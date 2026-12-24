@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
-import { values, founders, brandStory, howWeMet, togetherPhotos } from '../data/site.js';
+import { values, founders, brandStory, ourStory, togetherPhotos } from '../data/site.js';
 ---
 <Base title="About & values" description="Why we started, who we are, and what we stand for.">
   <section class="band yellow">
@@ -24,7 +24,7 @@ import { values, founders, brandStory, howWeMet, togetherPhotos } from '../data/
   <section class="band">
     <div class="wrap">
       <h2>Meet the founders</h2>
-      <!-- Names, roles, bios, fun facts and photos are set in src/data/site.js (founders). -->
+      <!-- Names, roles, bios and photos are set in src/data/site.js (founders). -->
       <div class="founders">
         {founders.map((f) => (
           <article class="founder">
@@ -32,8 +32,7 @@ import { values, founders, brandStory, howWeMet, togetherPhotos } from '../data/
             <div>
               <h3>{f.name}</h3>
               <p class="role">{f.role}</p>
-              {f.bio ? <p>{f.bio}</p> : <p class="todo">[2 to 3 sentences about {f.name}, in your own words]</p>}
-              <p class="fun"><b>Fun fact:</b> {f.funFact || <span class="todo">[one fun fact about {f.name}]</span>}</p>
+              <p>{f.bio}</p>
             </div>
           </article>
         ))}
@@ -43,11 +42,14 @@ import { values, founders, brandStory, howWeMet, togetherPhotos } from '../data/
 
   <section class="band panel">
     <div class="wrap">
-      <h2>{howWeMet.title}</h2>
-      <p class="lead">{howWeMet.lead}</p>
-      {howWeMet.paragraphs.length
-        ? howWeMet.paragraphs.map((p) => <p>{p}</p>)
-        : <p class="todo">[Your story: where and how you met, what happened next, and how The Brave Class began]</p>}
+      <div class="two">
+        {ourStory.map((part) => (
+          <div>
+            <h2>{part.title}</h2>
+            {part.paragraphs.map((p) => <p>{p}</p>)}
+          </div>
+        ))}
+      </div>
       <div class="together">
         {togetherPhotos.map((ph) => (
           <Photo src={ph.src} alt={ph.alt} label={ph.label} ratio="4 / 3" />
@@ -101,8 +103,6 @@ import { values, founders, brandStory, howWeMet, togetherPhotos } from '../data/
   .founder h3 { margin-bottom: 4px; }
   .founder p { margin-bottom: 0.6em; }
   .role { color: var(--red-text); font-weight: 700; }
-  .fun { background: var(--panel); border-radius: 12px; padding: 10px 14px; }
-  .todo { color: var(--soft); font-style: italic; }
   .together { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
   @media (max-width: 980px) { .founders { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 820px) { .two { grid-template-columns: minmax(0, 1fr); } .together { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

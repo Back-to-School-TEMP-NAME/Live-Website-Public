@@ -19,7 +19,7 @@ Most text (courses, values, FAQ, disclaimer) lives in `src/data/site.js`.
 ## Adding photos
 
 1. Put the photo in `public/images/`, e.g. `public/images/johann.jpg` (JPG, at least 600×600 px for founders, 1200 px wide for the big homepage photo).
-2. Open `src/data/site.js` and write the path, e.g. `photo: '/images/johann.jpg'`, plus the bio and fun fact for that founder.
+2. Open `src/data/site.js` and write the path, e.g. `photo: '/images/johann.jpg'`, plus the bio for that founder.
 3. Until a photo is set, the site shows a dashed placeholder box.
 
 Use real photos of us and our classes only, no stock photos of strangers.
@@ -51,12 +51,16 @@ The site is hosted on [Netlify](https://www.netlify.com). The build settings are
 2. Choose **Add new project → Import an existing project → GitHub**, and pick `Live-Website-Public`. If the organisation isn't listed, click **Configure the Netlify app on GitHub** and give it access to Back-to-School-TEMP-NAME.
 3. Netlify reads `netlify.toml` and fills in the build settings. Click **Deploy**.
 4. Every pull request then gets its own preview link, so the other founder can see the change before merging. Merging to `main` updates the live site.
+   If a brand-new pull request's preview fails within seconds and the Netlify log says `git ref pull/…/head does not exist`, Netlify was too quick for GitHub. Open the failed deploy in Netlify and retry it.
+   For the same reason, a preview can say "ready" but show the version before your last change. If a change is missing after a refresh, retry the latest deploy in Netlify.
 5. Our domain, thebraveclass.com, is added in Netlify under **Domain management**.
 
 ## Still to do
 
-- [ ] Add real founder photos and intros, and the big homepage photo (see "Adding photos")
-- [ ] Connect the sign-up form to MailerLite
+- [x] Add real founder photos and intros
+- [ ] Add the big homepage photo of one of us teaching (see "Adding photos")
+- [x] Connect the sign-up form to MailerLite (its address is at the top of `src/pages/free-class.astro`)
 - [x] Fill in the "To confirm" parts of the privacy policy (`src/pages/privacy.astro`)
 - [ ] Add the final refund policy
-- [ ] Connect Netlify (see "Putting the site online") and add our own domain
+- [x] Connect Netlify (see "Putting the site online") and add our own domain
+- [ ] Set the dates for the free taster classes

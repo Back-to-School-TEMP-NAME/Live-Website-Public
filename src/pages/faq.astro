@@ -16,6 +16,7 @@ import { faqs, disclaimer, contactEmail } from '../data/site.js';
         <details>
           <summary>{f.q}</summary>
           <p>{f.a}</p>
+          {f.link && <p><a href={f.link.href}>{f.link.label}</a></p>}
         </details>
       ))}
       <!-- TODO: add the final refund policy before the first paid class. -->
