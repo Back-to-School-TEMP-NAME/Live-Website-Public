@@ -106,7 +106,8 @@ export const ourStory = [
     title: 'How The Brave Class began',
     paragraphs: [
       "For six months we worked hard and talked constantly, which our co-workers weren't always thrilled about. We dreamed up idea after idea, until we landed on one: teaching people AI for everyday life and how to stay safe online.",
-      "Around then, our family and friends were taking AI courses for work and coming away with more questions than answers. We'd both found school harder than most, so we knew that feeling. It's like jumping into advanced maths without the basics: you might follow along, but you'll never use it in real life. We wanted to start with the basics and leave no question unanswered. That's why we started The Brave Class.",
+      "Around then, our family and friends were taking AI courses for work and coming away with more questions than answers. We'd both found school harder than most, so we knew that feeling. It's like jumping into advanced maths without the basics: you might follow along, but you'll never use it in real life. We wanted to start with the basics and leave no question unanswered.",
+      "Staying safe online mattered just as much. Members of both our families had been victims of scams that looked completely real. We realised that scams can fool anyone, so we made staying safe online a core part of what we teach. That's why we started The Brave Class.",
     ],
   },
 ];
