@@ -59,7 +59,7 @@ The site is hosted on [Netlify](https://www.netlify.com). The build settings are
 
 - [x] Add real founder photos and intros
 - [ ] Add the big homepage photo of one of us teaching (see "Adding photos")
-- [ ] Connect the sign-up form to MailerLite
+- [x] Connect the sign-up form to MailerLite (its address is at the top of `src/pages/free-class.astro`)
 - [x] Fill in the "To confirm" parts of the privacy policy (`src/pages/privacy.astro`)
 - [ ] Add the final refund policy
 - [x] Connect Netlify (see "Putting the site online") and add our own domain

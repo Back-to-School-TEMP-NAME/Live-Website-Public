@@ -30,7 +30,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
   </head>
   <body>
-    <div class="draft">Draft · the sign-up form is not connected yet. To ask about a class, email <a href={`mailto:${contactEmail}`}>{contactEmail}</a></div>
     <header>
       <div class="wrap bar">
         <a class="logo" href="/">
@@ -65,8 +64,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 </html>
 
 <style>
-  .draft { background: var(--ink); color: #fff; font-size: 15px; text-align: center; padding: 8px 16px; }
-  .draft a { color: #fff; }
   header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); padding-inline: max(5vw, 16px); }
   .bar { display: flex; align-items: center; gap: 12px 28px; flex-wrap: wrap; padding-block: 12px; }
   .logo { font: 700 24px var(--font-head); text-decoration: none; display: flex; align-items: center; gap: 10px; letter-spacing: -0.01em; }
